@@ -11,7 +11,6 @@ permalink: /contact/
   <p><strong>Email:</strong> <a href="mailto:mkarbala@purdue.edu">mkarbala@purdue.edu</a></p>
 
 <p><strong>Address:</strong><br>
-Office: BHEE 052<br>
 Elmore Family School of Electrical and Computer Engineering<br>
 Purdue University<br>
 West Lafayette, IN, USA
