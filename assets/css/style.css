@@ -235,6 +235,16 @@ body.home .page-content {
   object-fit: contain;
 }
 
+.profile-social .profile-cv-icon {
+  display: inline-block;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
 .home-content {
   min-width: 0;
 }
@@ -289,8 +299,13 @@ body.home .page-content {
 
 .news-date {
   font-weight: 700;
-  color: var(--accent);
+  color: #000;
   white-space: nowrap;
+}
+
+.news-paper-title {
+  color: var(--accent);
+  font-style: normal;
 }
 
 /* Existing content pages */
@@ -362,16 +377,42 @@ body.publications .pub-title {
   text-decoration: none;
 }
 
-body.publications .pub-title--unlinked {
-  color: var(--text);
-}
-
 body.publications a.pub-title:hover {
   text-decoration: underline;
 }
 
 body.publications .pub-entry em {
   font-style: italic;
+}
+
+/* Status badges sit beneath each publication citation. */
+body.publications .pub-status {
+  display: inline-block;
+  margin-top: 7px;
+  padding: 3px 11px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 650;
+}
+
+body.publications .pub-status--published {
+  color: #216e40;
+  background: #eaf7ef;
+  border-color: #c7e8d3;
+}
+
+body.publications .pub-status--under-review {
+  color: #59616d;
+  background: #f1f2f4;
+  border-color: #dfe3e8;
+}
+
+body.publications .pub-status--accepted {
+  color: #225dad;
+  background: #ebf3ff;
+  border-color: #c5dcfa;
 }
 
 @media (max-width: 560px) {

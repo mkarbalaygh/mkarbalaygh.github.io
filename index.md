@@ -3,13 +3,15 @@ layout: default
 title: "Home"
 ---
 
+<!-- pages-refresh: 2026-10-13-wcnc-ai-isac -->
+
 <div class="home-grid">
   <aside class="profile-card">
     <img class="profile-photo"
          src="/assets/images/52616DFD-22BC-42F9-9AD0-132018D2E23D_1_105_c.jpeg"
          alt="Mehdi Karbalayghareh">
 
-    <h1 class="profile-name">Mehdi Karbalayghareh, Ph.D.</h1>
+    <h1 class="profile-name">Mehdi Karbalayghareh</h1>
     <p class="profile-title">Postdoctoral Research Associate</p>
     <p class="profile-affiliation">Elmore Family School of Electrical and Computer Engineering<br>Purdue University</p>
     <a class="profile-email" href="mailto:mkarbala@purdue.edu">mkarbala@purdue.edu</a>
@@ -23,6 +25,9 @@ title: "Home"
       </a>
       <a href="mailto:mkarbala@purdue.edu" title="Email">
         <img src="/assets/images/email.png" alt="Email">
+      </a>
+      <a href="/files/mehdi-cv.pdf" target="_blank" rel="noopener noreferrer" title="Curriculum Vitae" aria-label="Curriculum Vitae">
+        <span class="profile-cv-icon" aria-hidden="true">CV</span>
       </a>
     </div>
   </aside>
@@ -45,6 +50,9 @@ title: "Home"
     <section class="section-block">
       <h2 class="section-heading">Recent News</h2>
       <ul class="news-list">
+        <li><strong class="news-date">[12/2026]</strong> Our paper “<span class="news-paper-title" style="color: var(--accent); font-style: normal;">Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs</span>” has been accepted to IEEE INFOCOM 2027!</li>
+        <li><strong class="news-date">[10/2026]</strong> Serving as Senior Personnel and Thrust/Task Lead on the NSF <a href="https://engineering.purdue.edu/HEIDRA" target="_blank" rel="noopener noreferrer">HEIDRA</a> project!</li>
+        <li><strong class="news-date">[10/2026]</strong> Serving on the Technical Program Committee (TPC) for the IEEE WCNC 2027 Workshop on AI-Aided Integrated Sensing and Communications (AI-ISAC)!</li>
         <li><strong class="news-date">[09/2026]</strong> Serving on the Technical Program Committee (TPC) for the IEEE ICC 2027!</li>
         <li><strong class="news-date">[07/2026]</strong> Our paper “<a href="https://arxiv.org/abs/2607.18649" target="_blank" rel="noopener noreferrer">Distributed Edge Learning under Imperfect Data Sensing</a>” has been accepted to the 2027 IEEE Information Theory Workshop (ITW)!</li>
         <li><strong class="news-date">[05/2026]</strong> Served as session chair at IEEE INFOCOM 2026 in Tokyo, Japan!</li>

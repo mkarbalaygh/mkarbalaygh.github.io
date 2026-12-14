@@ -8,8 +8,14 @@ permalink: /services/
 
 <div class="services-page">
 
+  <h3>Research &amp; Project Leadership</h3>
+  <ul class="service-list">
+    <li>Senior Personnel and Thrust/Task Lead, NSF <a href="https://engineering.purdue.edu/HEIDRA" target="_blank" rel="noopener noreferrer">HEIDRA</a> project</li>
+  </ul>
+
   <h3>Technical Program Committee</h3>
   <ul class="service-list">
+    <li>IEEE Wireless Communications and Networking Conference (WCNC) — 1st Workshop on AI-Aided Integrated Sensing and Communications (AI-ISAC), 2027</li>
     <li>IEEE International Conference on Communications (ICC), 2027</li>
   </ul>
 
