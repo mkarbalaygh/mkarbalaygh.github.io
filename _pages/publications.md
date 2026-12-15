@@ -74,7 +74,7 @@ permalink: /publications/
       A. Rajasekaran, <strong>M. Karbalayghareh</strong>, X. Ma, D. J. Love, and C. G. Brinton, <em>submitted to IEEE ICC</em>, 2027.
       <br><span class="pub-status pub-status--under-review">Under Review</span>
     </li>
-    <li class="pub-entry"><span class="pub-id">[C13]</span><span class="pub-title pub-title--unlinked">Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs</span><br>
+    <li class="pub-entry"><span class="pub-id">[C13]</span><a class="pub-title" href="https://arxiv.org/abs/2612.20297" target="_blank" rel="noopener noreferrer" title="Read on arXiv">Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs</a><br>
       <strong>M. Karbalayghareh</strong>, D. J. Love, and C. G. Brinton, <em>accepted for publication in IEEE INFOCOM</em>, 2027.
       <br><span class="pub-status pub-status--accepted">Accepted</span>
     </li>
