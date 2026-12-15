@@ -50,7 +50,7 @@ title: "Home"
     <section class="section-block">
       <h2 class="section-heading">Recent News</h2>
       <ul class="news-list">
-        <li><strong class="news-date">[12/2026]</strong> Our paper “<span class="news-paper-title" style="color: var(--accent); font-style: normal;">Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs</span>” has been accepted to IEEE INFOCOM 2027!</li>
+        <li><strong class="news-date">[12/2026]</strong> Our paper “<a class="news-paper-title" style="color: var(--accent); font-style: normal;" href="https://arxiv.org/abs/2612.20297" target="_blank" rel="noopener noreferrer">Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs</a>” has been accepted to IEEE INFOCOM 2027!</li>
         <li><strong class="news-date">[10/2026]</strong> Serving as Senior Personnel and Thrust/Task Lead on the NSF <a href="https://engineering.purdue.edu/HEIDRA" target="_blank" rel="noopener noreferrer">HEIDRA</a> project!</li>
         <li><strong class="news-date">[10/2026]</strong> Serving on the Technical Program Committee (TPC) for the IEEE WCNC 2027 Workshop on AI-Aided Integrated Sensing and Communications (AI-ISAC)!</li>
         <li><strong class="news-date">[09/2026]</strong> Serving on the Technical Program Committee (TPC) for the IEEE ICC 2027!</li>
